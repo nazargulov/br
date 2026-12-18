@@ -110,7 +110,7 @@
         <input id="email" type="email" placeholder="voce@empresa.com.br" autocomplete="email">
         <label>Pagamento seguro</label>
         <div class="method-grid">
-            <button class="method-option selected" type="button" data-provider="stripe" data-price30="R$19,90 uma vez" data-price365="R$99,00 uma vez">
+            <button class="method-option selected" type="button" data-provider="stripe" data-price30="R$9,90 uma vez" data-price365="R$59,00 uma vez">
                 <span class="method-name">Stripe <span class="badge">Pagamento único</span></span>
                 <span class="method-hint">PIX, cartão e carteiras digitais conforme disponibilidade</span>
             </button>
@@ -134,14 +134,14 @@
 
         // Price version shown on this page. The billing server charges the version a
         // page displayed, so PV and the prices in PLANS always change together.
-        const PV = 2;
+        const PV = 1;
 
         // Plan catalog — single place on this page. Limits mirror /planos.html.
         const PLANS = {
-            premium_30d:    { price: 'R$19,90 uma vez',  volume: 'Acesso por 30 dias · 500 emails por dia (renova todo dia) — até 15.000 no mês' },
-            premium_365d:   { price: 'R$99,00 uma vez',  volume: 'Acesso por 365 dias · 500 emails por dia (renova todo dia) — até 182.500 no ano' },
-            premium_ws_30d: { price: 'R$49,90 uma vez',  volume: 'Workspace · 30 dias · 2.000 emails por dia (renova todo dia) — só em conta com domínio próprio (não @gmail.com)' },
-            premium_ws_365d:{ price: 'R$249,00 uma vez', volume: 'Workspace · 365 dias · 2.000 emails por dia (renova todo dia) — só em conta com domínio próprio (não @gmail.com)' },
+            premium_30d:    { price: 'R$9,90 uma vez',  volume: 'Acesso por 30 dias · 500 emails por dia (renova todo dia) — até 15.000 no mês' },
+            premium_365d:   { price: 'R$59,00 uma vez',  volume: 'Acesso por 365 dias · 500 emails por dia (renova todo dia) — até 182.500 no ano' },
+            premium_ws_30d: { price: 'R$29,90 uma vez',  volume: 'Workspace · 30 dias · 2.000 emails por dia (renova todo dia) — só em conta com domínio próprio (não @gmail.com)' },
+            premium_ws_365d:{ price: 'R$199,00 uma vez', volume: 'Workspace · 365 dias · 2.000 emails por dia (renova todo dia) — só em conta com domínio próprio (não @gmail.com)' },
         };
 
         function selectedPlan() {

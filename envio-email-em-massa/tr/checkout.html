@@ -29,13 +29,13 @@
         <div>
           <label>Erişim süresi</label>
           <div class="plan-selector">
-            <button class="plan-option selected" type="button" data-plan="premium_30d" data-price="$6.99">
+            <button class="plan-option selected" type="button" data-plan="premium_30d" data-price="$2.99">
               <strong>30 gün</strong>
-              <span>$6.99 tek seferlik</span>
+              <span>$2.99 tek seferlik</span>
             </button>
-            <button class="plan-option" type="button" data-plan="premium_365d" data-price="$39.00">
+            <button class="plan-option" type="button" data-plan="premium_365d" data-price="$29.00">
               <strong>365 gün</strong>
-              <span>$39.00 tek seferlik · %53 tasarruf</span>
+              <span>$29.00 tek seferlik · %19 tasarruf</span>
             </button>
           </div>
           <p id="planVolume" style="font-size: 0.85rem; color: #04ae45; font-weight: 600; margin-top: 8px;"></p>
@@ -47,7 +47,7 @@
             <span>Kart ve desteklenen dijital cüzdanlar. Ödeme bilgileri Stripe tarafından işlenir.</span>
           </div>
         </div>
-        <button class="button full" id="payButton" type="button">Devam et - $6.99 tek seferlik</button>
+        <button class="button full" id="payButton" type="button">Devam et - $2.99 tek seferlik</button>
       </div>
       <div id="checkoutStatus" class="status-box" hidden></div>
       <p class="fine-print">Devam ederek <a href="terms">Şartlar</a>, <a href="privacy">Gizlilik Politikası</a> ve <a href="refund">İade Politikası</a>'nı kabul etmiş olursunuz.</p>
@@ -101,7 +101,7 @@
             provider: 'stripe',
             market: 'tr',
             locale: 'tr-TR',
-            pv: 2
+            pv: 1
           })
         });
         const payload = await response.json().catch(() => ({}));

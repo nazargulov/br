@@ -19,7 +19,7 @@ EmailMassa funciona dentro do próprio Gmail do usuário, o que garante alta ent
 
 ## Planos
 - Gratuito: 1 campanha por dia, sem limite de destinatários do EmailMassa (vale o limite da conta Gmail, 500 por dia em @gmail.com), até 30 campanhas no total, com tracking e importação do Google Sheets
-- Premium: até 500 emails por dia, campanhas ilimitadas. Pagamento único (sem assinatura recorrente), R$19,90 por 30 dias ou R$99 por 365 dias
+- Premium: até 500 emails por dia, campanhas ilimitadas. Pagamento único (sem assinatura recorrente), R$9,90 por 30 dias ou R$59 por 365 dias
 
 ## Para quem é
 Pequenas empresas, freelancers, prospecção (cold email), newsletters e comunicação interna que já usam o Gmail e querem enviar email em massa de forma barata, sem assinatura mensal e sem migrar para uma plataforma dedicada.
